@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+  <title>index</title>
+
+  <script type="module" crossorigin src="/2025W6/assets/main-D3ep9Rq4.js"></script>
+  <link rel="stylesheet" crossorigin href="/2025W6/assets/main-DBCQacYz.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-md navbar-light bg-light border-bottom py-3">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="/2025W6/assets/logo-CRTeTChE.svg" alt="logo"></a>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item me-3">
+          <a class="nav-link" href="#">服務方案</a>
+        </li>
+        <li class="nav-item me-3">
+          <a class="nav-link" href="#">關於職旅</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">聯絡我們</a>
+        </li>
+      </ul>
+    </div>
+    <div> <a href="index.html"><img src="/2025W6/assets/avatar-QGHQ479s.png" alt="user-img"
+          class="user-img rounded-circle border me-2">Mokumaru</a>
+      <a data-bs-toggle="offcanvas" href="#offcanvas" role="button" aria-controls="offcanvas">
+        <div class="p-2"> <span class="navbar-toggler-icon d-md-none"></span></div>
+      </a>
+    </div>
+
+  </div>
+</nav>
+<div class="offcanvas offcanvas-start p-5" tabindex="-1" id="offcanvas" aria-labelledby="offcanvas">
+  <div class="offcanvas-header">
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column justify-content-between">
+    <ul class="navbar-nav mx-auto mb-lg-0 text-center">
+      <li class="nav-item py-2 mb-5">
+        <a class="nav-link" href="#">服務方案</a>
+      </li>
+      <li class="nav-item py-2 mb-5">
+        <a class="nav-link" href="#">關於職旅</a>
+      </li>
+      <li class="nav-item py-2">
+        <a class="nav-link" href="#">聯絡我們</a>
+      </li>
+    </ul>
+    <button type="button" class="btn btn-secondary">登入/註冊</button>
+  </div>
+</div>    <main class="bg-natural-95">
+      <div class="container py-6 py-md-7">
+        <div class="row justify-content-center">
+          <div class="col-md-10">
+            <ul class="nav nav-pills mb-5 justify-content-center tab-btn-bg" id="pills-tab" role="tablist">
+              <li class="nav-item  me-4" role="presentation">
+                <button class="nav-link  border  active" id="pills-profile-tab" data-bs-toggle="pill"
+                  data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile"
+                  aria-selected="true"><span class="material-icons-outlined me-1 align-bottom">
+                    face
+                  </span>個人資料</button>
+              </li>
+              <li class="nav-item  me-4" role="presentation">
+                <button class="nav-link border" id="pills-reservation-tab" data-bs-toggle="pill"
+                  data-bs-target="#pills-reservation" type="button" role="tab" aria-controls="pills-reservation"
+                  aria-selected="false">
+                  <span class="material-icons-outlined me-1 align-bottom">
+                    pending_actions
+                  </span>預約紀錄</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link border" id="pills-plan-tab" data-bs-toggle="pill" data-bs-target="#pills-plan"
+                  type="button" role="tab" aria-controls="pills-plan" aria-selected="false"><span
+                    class="material-icons-outlined  me-1 align-bottom">
+                    list_alt
+                  </span>職旅計劃</button>
+              </li>
+            </ul>
+            <div class="tab-content rounded-3 bg-white shadow p-6" id="pills-tabContent">
+              <div class="tab-pane fade show active" id="pills-profile" role="tabpanel"
+                aria-labelledby="pills-profile-tab" tabindex="0">
+                <div class="d-flex flex-column flex-md-row">
+                  <div class="flex-shrink-0 side-width me-4">
+                    <h2 class="fs-4">個人資料</h2>
+                  </div>
+                  <div class="w-100">
+                    <div class="mb-4">
+                      <img src="/2025W6/assets/avatar-QGHQ479s.png" class="rounded-circle me-3" alt="avatar">
+                      <label for="avatarUpload" class="btn border align-bottom"><span
+                          class="material-icons-outlined me-1 align-bottom">
+                          file_upload
+                        </span>更新頭貼</label>
+                      <input type="file" name="avatarUpload" id="avatarUpload" class="d-none">
+                    </div>
+                    <div class="mb-4">
+                      <div class="form-floating">
+                        <input type="text" class="form-control" id="name" placeholder="姓名" value="Mokumaru">
+                        <label for="name">姓名</label>
+                      </div>
+                    </div>
+                    <div class="mb-4">
+                      <p class="mb-2">性別</p>
+                      <div class="px-2">
+                        <div class="form-check form-check-inline me-4 mb-2">
+                          <input class="form-check-input" type="radio" name="sex" id="sex-female" value="female"
+                            checked>
+                          <label class="form-check-label" for="sex-female">女性</label>
+                        </div>
+                        <div class="form-check form-check-inline  me-4 mb-2">
+                          <input class="form-check-input" type="radio" name="sex" id="sex-male" value="male">
+                          <label class="form-check-label" for="sex-male">男性</label>
+                        </div>
+                        <div class="form-check form-check-inline  me-4 mb-2">
+                          <input class="form-check-input" type="radio" name="sex" id="sex-secret" value="secret">
+                          <label class="form-check-label" for="sex-secret">不願透露</label>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mb-4">
+                      <div class="form-floating">
+                        <input type="text" class="form-control" id="birthday" placeholder="生日" value="2000/01/10">
+                        <label for="birthday">生日</label>
+                      </div>
+                    </div>
+                    <div class="mb-4">
+                      <p class="mb-2">密碼</p>
+                      <button type="button" class="btn border me-4">修改密碼<span
+                          class="material-icons-outlined ms-1 align-bottom">
+                          chevron_right
+                        </span></button>
+                    </div>
+                    <div class="mb-4">
+                      <div class="form-floating">
+                        <input type="text" class="form-control" id="mail" placeholder="信箱" value="mokumaru@mail.com">
+                        <label for="mail">信箱</label>
+                      </div>
+                      <p class="ps-2 text-natural-50">盡量勿使用Yahoo或Hotmail郵件信箱，以免因擋信、漏信</p>
+                    </div>
+                    <div class="mb-4">
+                      <div class="form-floating">
+                        <input type="text" class="form-control" id="phone" placeholder="聯絡電話" value="09-1234-5678">
+                        <label for="phone">聯絡電話</label>
+                      </div>
+                    </div>
+                    <div class="mb-4">
+                      <div class="form-floating">
+                        <input type="text" class="form-control" id="address" placeholder="通訊地址" value="高雄市三民區九如一路 87 號">
+                        <label for="address">通訊地址</label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex justify-content-center">
+                  <button type="button" class="btn border me-4">重新填寫<span
+                      class="material-icons-outlined ms-1 align-bottom">
+                      chevron_right
+                    </span></button>
+                  <button type="button" class="btn btn-dark">儲存更新<span
+                      class="material-icons-outlined ms-1 align-bottom">
+                      chevron_right
+                    </span></button>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="pills-reservation" role="tabpanel" aria-labelledby="pills-reservation-tab"
+                tabindex="0">
+                <h2 class="fs-4 mb-4">預約紀錄</h2>
+                <div class="d-flex mb-5">
+                  <div class="card w-100 me-4">
+                    <div class="card-body text-center py-4">
+                      <h3 class="fs-2 text-primary fw-bold   mb-2">3</h3>
+                      <p class="fs-5 text-natural-50">已完成諮詢</p>
+                    </div>
+                  </div>
+                  <div class="card  w-100 me-4">
+                    <div class="card-body text-center py-4">
+                      <h3 class="fs-2 text-primary fw-bold   mb-2">2025/10/10</h3>
+                      <p class="fs-5 text-natural-50">即將到來</p>
+                    </div>
+                  </div>
+                  <div class="card  w-100">
+                    <div class="card-body text-center py-4">
+                      <h3 class="fs-2 text-primary fw-bold   mb-2">3/6</h3>
+                      <p class="fs-5 text-natural-50">使用方案進度</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex justify-content-between mb-4">
+                  <div>
+                    <button type="button" class="btn btn-dark me-2">全部預約</button>
+                    <button type="button" class="btn btn-outline-dark border me-2">已完成</button>
+                    <button type="button" class="btn btn-outline-dark border">已取消</button>
+                  </div>
+                  <div class="dropdown">
+                    <button class="btn border" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      排序<span class="material-icons-outlined ms-1 align-bottom">
+                        filter_list
+                      </span>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                      <li><a class="dropdown-item" href="#">新到舊</a></li>
+                      <li><a class="dropdown-item" href="#">舊到新</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <table class="table table-striped table-hover">
+                  <thead>
+                    <tr>
+                      <th scope="col">諮詢方案</th>
+                      <th scope="col">預約日期</th>
+                      <th scope="col">諮詢時長</th>
+                      <th scope="col">諮詢方式</th>
+                      <th scope="col">上課狀態</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>職涯定位-職涯探索包 | 6/6堂</td>
+                      <td>2025/11/11</td>
+                      <td>60分鐘</td>
+                      <td><span class="badge rounded-pill  border">視訊</span></td>
+                      <td>等待上課</td>
+                    </tr>
+                    <tr>
+                      <td>職涯定位-職涯探索包 | 5/6堂</td>
+                      <td>2025/10/10</td>
+                      <td>60分鐘</td>
+                      <td><span class="badge rounded-pill  border">視訊</span></td>
+                      <td>等待上課</td>
+                    </tr>
+                    <tr>
+                      <td class="text-natural-60">職涯定位-職涯探索包 | 4/6堂</td>
+                      <td class="text-natural-60">2025/09/09</td>
+                      <td class="text-natural-60">60分鐘</td>
+                      <td><span class="badge rounded-pill  border">視訊</span></td>
+                      <td class="text-natural-60">已完成</td>
+                    </tr>
+                    <tr>
+                      <td class="text-natural-60">職涯定位-職涯探索包 | 3/6堂</td>
+                      <td class="text-natural-60">2025/08/08</td>
+                      <td class="text-natural-60">60分鐘</td>
+                      <td><span class="badge rounded-pill  border">面對面</span></td>
+                      <td class="text-natural-60">已完成</td>
+                    </tr>
+                    <tr>
+                      <td class="text-natural-60">職涯定位-職涯探索包 | 2/6堂</td>
+                      <td class="text-natural-60">2025/07/07</td>
+                      <td class="text-natural-60">60分鐘</td>
+                      <td><span class="badge rounded-pill  border">面對面</span></td>
+                      <td class="text-natural-60">已完成</td>
+                    </tr>
+                    <tr>
+                      <td class="text-natural-60">職涯定位-職涯探索包 | 1/6堂</td>
+                      <td class="text-natural-60">2025/06/06</td>
+                      <td class="text-natural-60">90分鐘</td>
+                      <td><span class="badge rounded-pill  border">面對面</span></td>
+                      <td class="text-natural-60">已完成</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="tab-pane fade" id="pills-plan" role="tabpanel" aria-labelledby="pills-plan-tab" tabindex="0">
+                <form>
+                  <div class="d-flex border-bottom pb-5 mb-5">
+                    <div class="flex-shrink-0 side-width me-4">
+                      <h2 class="fs-4 mb-2">職旅計劃概況</h2>
+                      <p class="text-natural-50">欄位皆為<span
+                          class="ms-1 badge rounded-pill text-bg-danger text-white border align-top">必填</span>
+                      </p>
+                    </div>
+                    <div class="w-100">
+                      <div class="mb-4">
+                        <p class="mb-2">目前職業狀態</p>
+                        <div class="px-2">
+                          <div class="form-check form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-status" id="job-fulltime"
+                              value="fulltime" checked>
+                            <label class="form-check-label" for="job-fulltime">全職上班族</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-status" id="job-parttime"
+                              value="parttime">
+                            <label class="form-check-label" for="job-parttime">兼職工作者</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-status" id="job-freetime"
+                              value="freetime">
+                            <label class="form-check-label" for="job-freetime">自由工作者/接案者</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-status" id="job-nomad" value="nomad">
+                            <label class="form-check-label" for="job-nomad">數位遊牧者</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-status" id="job-owner" value="owner">
+                            <label class="form-check-label" for="job-owner">創業者/企業主</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-status" id="job-wait" value="wait">
+                            <label class="form-check-label" for="job-wait">待業中</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-status" id="job-others"
+                              value="others">
+                            <label class="form-check-label" for="job-others">其他</label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="dropdown mb-4">
+                        <button class="form-select text-start py-3" type="button" data-bs-toggle="dropdown"
+                          aria-expanded="false">
+                          工作產業
+                        </button>
+                        <ul class="dropdown-menu w-100 mt-2">
+                          <li><a class="dropdown-item" href="#">科技</a></li>
+                          <li><a class="dropdown-item" href="#">媒體</a></li>
+                          <li><a class="dropdown-item" href="#">教育</a></li>
+                          <li><a class="dropdown-item" href="#">金融</a></li>
+                          <li><a class="dropdown-item" href="#">醫療健康</a></li>
+                          <li><a class="dropdown-item" href="#">零售製造</a></li>
+                          <li><a class="dropdown-item" href="#">服務業</a></li>
+                          <li><a class="dropdown-item" href="#">藝術創意</a></li>
+                          <li><a class="dropdown-item" href="#">非營利組織</a></li>
+                        </ul>
+                      </div>
+                      <div class="dropdown mb-4">
+                        <button class="form-select text-start py-3" type="button" data-bs-toggle="dropdown"
+                          aria-expanded="false">
+                          工作年資
+                        </button>
+                        <ul class="dropdown-menu w-100 mt-2">
+                          <li><a class="dropdown-item" href="#">1 年以下</a></li>
+                          <li><a class="dropdown-item" href="#">1-3 年</a></li>
+                          <li><a class="dropdown-item" href="#">3-5 年</a></li>
+                          <li><a class="dropdown-item" href="#">5-10 年</a></li>
+                          <li><a class="dropdown-item" href="#">10 年以上</a></li>
+                        </ul>
+                      </div>
+                      <div class="mb-4">
+                        <p class="mb-2">月收入區間</p>
+                        <div class="px-2">
+                          <div class="form-check form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-salary" id="job-salary-3down"
+                              value="salary-3down" checked>
+                            <label class="form-check-label" for="job-salary-3down">3 萬以下</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-salary" id="job-salary-3up"
+                              value="salary-3up">
+                            <label class="form-check-label" for="job-salary-3up">3-5 萬</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-salary" id="job-salary-5up"
+                              value="salary-5up">
+                            <label class="form-check-label" for="job-salary-5up">5-8 萬</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-salary" id="job-salary-8up"
+                              value="salary-8up">
+                            <label class="form-check-label" for="job-salary-8up">8-12 萬</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-salary" id="job-salary-12up"
+                              value="salary-12up">
+                            <label class="form-check-label" for="job-salary-12up">12-20 萬</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-salary" id="job-salary-20up"
+                              value="salary-20up">
+                            <label class="form-check-label" for="job-salary-20up">20 萬以上</label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="職業摘要（簡短描述您的專業背景和核心競爭力最多 300 字"
+                            id="job-description" style="height: 160px" maxlength="300"></textarea>
+                          <label for="job-description">職業摘要（簡短描述您的專業背景和核心競爭力最多 300 字</label>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="form-floating">
+                          <input type="text" class="form-control" id="portfolio" placeholder="作品案例展示">
+                          <label for="portfolio">作品案例展示</label>
+                        </div>
+                      </div>
+                      <div>
+                        <p class="mb-2">附件檔案</p>
+                        <label for="fileUpload" class="btn border"><span
+                            class="material-icons-outlined me-1 align-bottom">
+                            file_upload
+                          </span>上傳檔案</label>
+                        <input type="file" name="fileUpload" id="fileUpload" class="d-none">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex border-bottom pb-5 mb-5">
+                    <div class="flex-shrink-0 side-width me-4">
+                      <h2 class="fs-4 mb-2">職涯規劃</h2>
+                      <p class="text-natural-50">欄位皆為<span
+                          class="ms-1 badge rounded-pill text-bg-danger text-white border align-top">必填</span>
+                      </p>
+                    </div>
+                    <div class="w-100">
+                      <div class="mb-4">
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="1 年短期職涯目標（最多 300 字）" id="job-short-term"
+                            style="height: 160px" maxlength="300"></textarea>
+                          <label for="job-short-term">1 年短期職涯目標（最多 300 字）</label>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="1-3 年中長期職涯願景（最多 300 字）" id="job-long-term"
+                            style="height: 160px" maxlength="300"></textarea>
+                          <label for="job-long-term">1-3 年中長期職涯願景（最多 300 字）</label>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <p class="mb-2">理想工作模式</p>
+                        <div class="px-2">
+                          <div class="form-check form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-mode" id="job-mode-office"
+                              value="mode-office" checked>
+                            <label class="form-check-label" for="job-mode-office">固定辦公室工作</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-mode" id="job-mode-mix"
+                              value="mode-mix">
+                            <label class="form-check-label" for="job-mode-mix">混合式工作(辦公室+遠端)</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-mode" id="job-mode-remote"
+                              value="mode-remote">
+                            <label class="form-check-label" for="job-mode-remote">完全遠端工作(固定地點)</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-mode" id="job-mode-nomad"
+                              value="mode-nomad">
+                            <label class="form-check-label" for="job-mode-nomad">數位遊牧(邊工作邊旅行)</label>
+                          </div>
+                          <div class="form-check form-check-inline  me-4 mb-2">
+                            <input class="form-check-input" type="radio" name="job-mode" id="job-mode-others"
+                              value="mode-others">
+                            <label class="form-check-label" for="job-mode-others">其他(請說明)</label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="form-floating">
+                          <input type="text" class="form-control" id="salary-target" placeholder="目標薪資/收入">
+                          <label for="salary-target">目標薪資/收入</label>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <p class="mb-2">目前面臨的職涯挑戰</p>
+                        <div class="px-2">
+                          <div class="form-check form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="uncertanty" id="job-uncertanty"
+                              name="job-challenge">
+                            <label class="form-check-label" for="job-uncertanty">
+                              方向不明確
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="skill-upgrade" id="job-skill-upgrade"
+                              name="job-challenge">
+                            <label class="form-check-label" for="job-skill-upgrade">
+                              技能需要提升
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="income-unstable"
+                              id="job-income-unstable" name="job-challenge">
+                            <label class="form-check-label" for="job-income-unstable">
+                              收入不穩定
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="find-customer" id="job-find-customer"
+                              name="job-challenge">
+                            <label class="form-check-label" for="job-find-customer">
+                              客戶開發困難
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="time-management"
+                              id="job-time-management" name="job-challenge">
+                            <label class="form-check-label" for="job-time-management">
+                              時間管理問題
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="life-unbalance"
+                              id="job-life-unbalance" name="job-challenge">
+                            <label class="form-check-label" for="job-life-unbalance">
+                              工作生活失衡
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="personal-network"
+                              id="job-personal-network" name="job-challenge">
+                            <label class="form-check-label" for="job-personal-network">
+                              缺乏人脈資源
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="others" id="job-challenge-others"
+                              name="job-challenge">
+                            <label class="form-check-label" for="job-challenge-others">
+                              其他(請說明)
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <p class="mb-2">期望獲得的協助與資源</p>
+                        <div class="px-2">
+                          <div class="form-check form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="support-job-direction"
+                              id="job-support-job-direction" name="job-support-job-direction">
+                            <label class="form-check-label" for="job-support-job-direction">
+                              職涯方向指導
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="support-skill-upgrade"
+                              id="job-support-skill-upgrade" name="job-support">
+                            <label class="form-check-label" for="job-support-skill-upgrade">
+                              專業技能提升建議
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="support-brand-establishment"
+                              id="job-support-brand-establishment" name="job-support">
+                            <label class="form-check-label" for="job-support-brand-establishment">
+                              個人品牌建立
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="support-strategy-and-pricing"
+                              id="job-support-strategy-and-pricing" name="job-support">
+                            <label class="form-check-label" for="job-support-strategy-and-pricing">
+                              接案策略與定價
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="support-find-customer"
+                              id="job-support-find-customer" name="job-support">
+                            <label class="form-check-label" for="job-support-find-customer">
+                              客戶開發方法
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="support-financial-planning"
+                              id="job-support-financial-planning" name="job-support">
+                            <label class="form-check-label" for="job-support-financial-planning">
+                              財務規劃
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="support-time-management"
+                              id="job-support-time-management" name="job-support">
+                            <label class="form-check-label" for="job-support-time-management">
+                              時間管理系統
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="support-work-life-balance"
+                              id="job-support-work-life-balance" name="job-support">
+                            <label class="form-check-label" for="job-support-work-life-balance">
+                              工作生活平衡
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="support-others"
+                              id="job-support-others" name="job-support">
+                            <label class="form-check-label" for="job-support-others">
+                              其他(請說明)
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <p class="mb-2">感興趣的服務方案</p>
+                        <div class="px-2">
+                          <div class="form-check form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="service-interest-explore-location"
+                              id="job-service-interest-explore-location" name="job-service-interest">
+                            <label class="form-check-label" for="job-service-interest-explore-location">
+                              探索定位
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="service-interest-customize"
+                              id="job-service-interest-customize" name="job-service-interest">
+                            <label class="form-check-label" for="job-service-interest-customize">
+                              客製化方案
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="service-interest-ojt"
+                              id="job-service-interest-ojt" name="job-service-interest">
+                            <label class="form-check-label" for="job-service-interest-ojt">
+                              實戰指導
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex border-bottom pb-5 mb-5">
+                    <div class="flex-shrink-0 side-width me-4">
+                      <h2 class="fs-4 mb-2">專業技能區塊</h2>
+                      <p class="text-natural-50">欄位皆為選填
+                      </p>
+                    </div>
+                    <div class="w-100">
+                      <div class="mb-4">
+                        <p class="mb-2">核心專業領域</p>
+                        <div class="px-2">
+                          <div class="form-check form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-design"
+                              id="job-kernalSkill-design" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-design">
+                              設計/創意
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-programing"
+                              id="job-kernalSkill-programing" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-programing">
+                              科技/程式開發
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-marketing"
+                              id="job-kernalSkill-marketing" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-marketing">
+                              行銷/公關
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-writing"
+                              id="job-kernalSkill-writing" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-writing">
+                              內容創作/寫作
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-consult"
+                              id="job-kernalSkill-consult" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-consult">
+                              顧問/諮詢
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-management"
+                              id="job-kernalSkill-management" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-management">
+                              商業/管理
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-counting"
+                              id="job-kernalSkill-counting" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-counting">
+                              財務/會計
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-education"
+                              id="job-kernalSkill-education" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-education">
+                              教育/培訓
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-law"
+                              id="job-kernalSkill-law" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-law">
+                              法律/合規
+                            </label>
+                          </div>
+                          <div class="form-check  form-check-inline me-4 mb-2">
+                            <input class="form-check-input" type="checkbox" value="kernalSkill-health"
+                              id="job-kernalSkill-health" name="job-kernalSkill">
+                            <label class="form-check-label" for="job-kernalSkill-health">
+                              健康/醫療
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="專業背景和核心競爭力（最多300字）" id="job-backgroundAndKey"
+                            style="height: 160px" maxlength="300"></textarea>
+                          <label for="job-text-backgroundAndKey">專業背景和核心競爭力（最多300字）</label>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="專業技能（最多300字）" id="job-text-skill"
+                            style="height: 160px" maxlength="300"></textarea>
+                          <label for="job-text-skill">專業技能（最多300字）</label>
+                        </div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="語文能力（最多300字）" id="job-text-language"
+                            style="height: 160px" maxlength="300"></textarea>
+                          <label for="job-text-language">語文能力（最多300字）</label>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="資格證照（最多300字）" id="job-text-certification"
+                            style="height: 160px" maxlength="300"></textarea>
+                          <label for="job-text-certification">資格證照（最多300字）</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex pb-5 mb-5">
+                    <div class="flex-shrink-0 side-width me-4">
+                      <h2 class="fs-4 mb-2">教育背景</h2>
+                      <p class="text-natural-50">欄位皆為選填
+                      </p>
+                    </div>
+                    <div class="w-100">
+                      <div class="mb-4">
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="學歷背景（最多500字）" id="job-text-eduction-background"
+                            style="height: 160px" maxlength="500"></textarea>
+                          <label for="job-text-eduction-background">學歷背景（最多500字）</label>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="form-floating">
+                          <textarea class="form-control" placeholder="專業培訓與工作坊（最多500字）" id="job-text-traningAndWorkshop"
+                            style="height: 160px" maxlength="500"></textarea>
+                          <label for="job-text-traningAndWorkshop">專業培訓與工作坊（最多500字）</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-center">
+                    <button type="button" class="btn border me-4">匯出 PDF<span
+                        class="material-icons-outlined ms-1 align-bottom">
+                        chevron_right
+                      </span></button>
+                    <button type="button" class="btn btn-dark">儲存更新<span
+                        class="material-icons-outlined ms-1 align-bottom">
+                        chevron_right
+                      </span></button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <nav class="navbar navbar-expand flex-wrap navbar-light bg-light py-5 border-top">
+  <div class="container">
+    <div id="navbarSupportedContent">
+      <ul class="navbar-nav mb-2 mb-lg-0 flex-wrap justify-content-center">
+        <li class="nav-item  px-5">
+          <a class="nav-link" href="#">服務方案</a>
+        </li>
+        <li class="nav-item  px-5">
+          <a class="nav-link" href="#">關於職旅</a>
+        </li>
+        <li class="nav-item  px-5">
+          <a class="nav-link" href="contact.html">聯絡我們</a>
+        </li>
+        <li class="nav-item  px-5">
+          <a class="nav-link" href="privacy.html">隱私權政策</a>
+        </li>
+        <li class="nav-item  px-5">
+          <a class="nav-link" href="policy.html">用戶條款</a>
+        </li>
+      </ul>
+    </div>
+    <p class="text-natural-50">Copyright © 2025 職旅 workway. All rights reserved.</p>
+  </div>
+</nav>
+</body>
+
+</html>
