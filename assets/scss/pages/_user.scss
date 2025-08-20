@@ -1,0 +1,6 @@
+.side-width {
+  width: 300px;
+  @include mobile {
+    width: 100%;
+  }
+}

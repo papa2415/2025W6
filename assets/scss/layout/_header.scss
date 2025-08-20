@@ -1,0 +1,12 @@
+.user-img {
+  width: 44px;
+  height: 44px;
+}
+.tab-btn-bg {
+  .nav-link {
+    background-color: $white;
+    &:hover {
+      background-color: $natural-90;
+    }
+  }
+}
